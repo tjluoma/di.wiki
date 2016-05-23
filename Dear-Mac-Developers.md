@@ -1,5 +1,3 @@
-# Dear Mac Developers:
-
 I started this project to make life easier for me, but I hope that it will also make life easier for your users too.
 
 You can see the original [README](https://github.com/tjluoma/di/blob/master/README.md) for more details, but the short version of my story is this:
