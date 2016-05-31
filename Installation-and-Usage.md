@@ -34,7 +34,7 @@ The easiest way to use these scripts is to download the ones that you want and p
 
 (Tip: Look for the “Raw” button, shown here: 
 
-<img src='img/github-raw.jpg' alt='Raw button'> 
+<img src='https://raw.githubusercontent.com/tjluoma/di/master/img/github-raw.jpg' alt='Raw button'> 
 
 to get the “raw” script without any HTML around it.)
 
@@ -98,4 +98,3 @@ Imagine that you wanted to install VLC and Bartender, and keep them up to date.
 Now they will be automatically kept up-to-date. That's all you need to do!
 
 If you decide that you want to add another app, for example: Evernote, simply download [di-evernote.sh](https://raw.githubusercontent.com/tjluoma/di/master/di-evernote.sh) and save it to /usr/local/bin/. Since you already have `di-all` and `launchd` configured, you don’t need to do anything else other than grab the new “di” file for the new app.
-
